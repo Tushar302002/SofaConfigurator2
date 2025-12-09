@@ -19,7 +19,7 @@ export default function MeshDetailsPanel({
 
     if (!hoveredMesh) return null;
     const targetMeshData = data.meshClickConfig.find((mesh) => mesh.meshName == hoveredMesh.name);
-    if(!targetMeshData) return;
+    if (!targetMeshData) return;
 
     return (
         <div
@@ -31,7 +31,7 @@ export default function MeshDetailsPanel({
                 </div>
             )}
             {/* Right side panel */}
-            <div className="absolute top-8 right-4 ml-auto w-100 backdrop-blur-sm shadow-xl rounded-lg z-30 p-6 flex flex-col">
+            <div className="absolute top-20 right-4 ml-auto w-100 backdrop-blur-sm shadow-xl rounded-lg z-30 p-6 flex flex-col">
 
                 {/* Tooltip */}
                 {/* <div className="absolute -top-5 right-8 bg-blue-500 text-white px-3 py-2 rounded-lg whitespace-nowrap shadow-lg">

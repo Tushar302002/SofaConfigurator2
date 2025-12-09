@@ -131,7 +131,7 @@ function FloatingLeftCart({ showMeasurements, setShowMeasurements,activeMaterial
             <div className="absolute -top-2 left-1/2 -translate-x-1/2 w-20 h-1.5 rounded-full bg-gradient-to-r from-gray-300 to-gray-200 border border-gray-300/50 shadow-sm" />
 
             {/* Enhanced Header */}
-            <div className="flex items-center justify-between">
+            {/* <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <div className="relative">
                   <div className="h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_12px_2px_rgba(16,185,129,0.3)]" />
@@ -141,7 +141,7 @@ function FloatingLeftCart({ showMeasurements, setShowMeasurements,activeMaterial
                   Customize
                 </h2>
               </div>
-            </div>
+            </div> */}
 
             {/* Enhanced MATERIALS Section */}
             <section className="space-y-3">
@@ -202,7 +202,7 @@ function FloatingLeftCart({ showMeasurements, setShowMeasurements,activeMaterial
             </section>
 
             {/* Enhanced SEAT CONFIG Section */}
-            <section className="space-y-3">
+            {/* <section className="space-y-3">
               <div className="flex items-center gap-2">
                 <div className="p-1.5 rounded-lg bg-blue-50 border border-blue-200">
                   <Sofa className="h-3.5 w-3.5 text-blue-600" />
@@ -226,7 +226,7 @@ function FloatingLeftCart({ showMeasurements, setShowMeasurements,activeMaterial
                   </button>
                 ))}
               </div>
-            </section>
+            </section> */}
 
             {/* Enhanced MEASUREMENTS TOGGLE */}
             <div className="flex items-center justify-between bg-gray-50 rounded-xl p-3 border border-gray-200">
@@ -250,12 +250,12 @@ function FloatingLeftCart({ showMeasurements, setShowMeasurements,activeMaterial
             </div>
 
             {/* Enhanced Footer */}
-            <div className="flex justify-between items-center pt-3 border-t border-gray-200">
+            {/* <div className="flex justify-between items-center pt-3 border-t border-gray-200">
               <span className="text-xs text-gray-500 font-medium">Material & Layout</span>
               <div className="text-xs text-gray-400">
                 Click ← to minimize
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       )}

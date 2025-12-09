@@ -28,7 +28,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/SofaBaseMaterial1/LOD-0/Base_Color.png",
               normalPath: "/textures/SofaBaseMaterial1/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -44,7 +44,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/SofaBaseMaterial2/LOD-0/Base_Color.png",
               normalPath: "/textures/SofaBaseMaterial2/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -60,7 +60,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/SofaBaseMaterial3/LOD-0/Base_Color.png",
               normalPath: "/textures/SofaBaseMaterial3/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -78,7 +78,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/TowelMaterial1/LOD-0/Base_Color.png",
               normalPath: "/textures/TowelMaterial1/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -94,7 +94,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/TowelMaterial2/LOD-0/Base_Color.png",
               normalPath: "/textures/TowelMaterial2/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -110,7 +110,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/TowelMaterial3/LOD-0/Base_Color.png",
               normalPath: "/textures/TowelMaterial3/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -120,43 +120,6 @@ export const data = {
           materialThresholds: [100]
         },
 
-        /* Legs */
-        {
-          id: "6",
-          materialName: "Royal Steel",
-          materialTexturePaths: {
-            "LOD-0": {
-              baseColorPath: "/textures/LegMaterial1/LOD-0/Base_Color.png",
-              roughnessPath: "/textures/LegMaterial1/LOD-0/Roughness.png",
-              metallicPath: "/textures/LegMaterial1/LOD-0/Metallic.png",
-              aoPath:"/textures/ao.png"
-            },
-          },
-          materialUsingCategories: {
-            categoriesNames: ["Leg Fabric"],
-            materialImagePath: "/images/Black.jfif",
-          },
-          materialThresholds: [100]
-        },
-        {
-          id: "7",
-          materialName: "Wooden Classic",
-          materialTexturePaths: {
-            "LOD-0": {
-              baseColorPath: "/textures/LegMaterial2/LOD-0/Base_Color.png",
-              roughnessPath: "/textures/LegMaterial2/LOD-0/Roughness.png",
-              metallicPath: "/textures/LegMaterial2/LOD-0/Metallic.png",
-              aoPath:"/textures/ao.png"
-            }
-          },
-          materialUsingCategories: {
-            categoriesNames: ["Leg Fabric"],
-            materialImagePath: "/images/Brown.jpg",
-          },
-          materialThresholds: [100]
-        },
-      
-
         /* Cushion 1 */
         {
           id: "0",
@@ -165,7 +128,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/Pillow1Material1/LOD-0/Base_Color.png",
               normalPath: "/textures/Pillow1Material1/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -181,7 +144,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/Pillow1Material2/LOD-0/Base_Color.png",
               normalPath: "/textures/Pillow1Material2/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -197,7 +160,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/Pillow1Material3/LOD-0/Base_Color.png",
               normalPath: "/textures/Pillow1Material3/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -216,7 +179,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/Pillow3Material1/LOD-0/Base_Color.png",
               normalPath: "/textures/Pillow3Material1/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -232,7 +195,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/Pillow3Material2/LOD-0/Base_Color.png",
               normalPath: "/textures/Pillow3Material2/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -248,7 +211,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/Pillow3Material3/LOD-0/Base_Color.png",
               normalPath: "/textures/Pillow3Material3/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -266,7 +229,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/Pillow2Material1/LOD-0/Base_Color.png",
               normalPath: "/textures/Pillow2Material1/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -282,7 +245,7 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/Pillow2Material2/LOD-0/Base_Color.png",
               normalPath: "/textures/Pillow2Material2/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
@@ -298,12 +261,48 @@ export const data = {
             "LOD-0": {
               baseColorPath: "/textures/Pillow2Material3/LOD-0/Base_Color.png",
               normalPath: "/textures/Pillow2Material3/LOD-0/Normal.png",
-              aoPath:"/textures/ao.png"
+              aoPath: "/textures/ao.png"
             },
           },
           materialUsingCategories: {
             categoriesNames: ["Cushion3 Fabric"],
             materialImagePath: "/images/Green.png",
+          },
+          materialThresholds: [100]
+        },
+
+        /* Legs */
+        {
+          id: "6",
+          materialName: "Royal Steel",
+          materialTexturePaths: {
+            "LOD-0": {
+              baseColorPath: "/textures/LegMaterial1/LOD-0/Base_Color.png",
+              roughnessPath: "/textures/LegMaterial1/LOD-0/Roughness.png",
+              metallicPath: "/textures/LegMaterial1/LOD-0/Metallic.png",
+              aoPath: "/textures/ao.png"
+            },
+          },
+          materialUsingCategories: {
+            categoriesNames: ["Leg Fabric"],
+            materialImagePath: "/images/Black.jfif",
+          },
+          materialThresholds: [100]
+        },
+        {
+          id: "7",
+          materialName: "Wooden Classic",
+          materialTexturePaths: {
+            "LOD-0": {
+              baseColorPath: "/textures/LegMaterial2/LOD-0/Base_Color.png",
+              roughnessPath: "/textures/LegMaterial2/LOD-0/Roughness.png",
+              metallicPath: "/textures/LegMaterial2/LOD-0/Metallic.png",
+              aoPath: "/textures/ao.png"
+            }
+          },
+          materialUsingCategories: {
+            categoriesNames: ["Leg Fabric"],
+            materialImagePath: "/images/Brown.jpg",
           },
           materialThresholds: [100]
         },

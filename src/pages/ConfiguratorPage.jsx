@@ -39,8 +39,7 @@ export default function ConfiguratorPage() {
 
 
   return (
-    <div className="h-screen bg-blue-100 p-4">
-      <div className="relative h-full rounded-4xl overflow-hidden shadow-xl">
+    <div className="relative h-screen">
         <Scene
           showMeasurements={showMeasurements}
           setShowMeasurements={setShowMeasurements}
@@ -61,7 +60,6 @@ export default function ConfiguratorPage() {
           setClickedMeshCategory={setClickedMeshCategory}
           categorySelectedMaterial={categorySelectedMaterial}
         />
-      </div>
     </div>
   );
 }
